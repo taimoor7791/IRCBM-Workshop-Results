@@ -1,0 +1,5 @@
+Sample,Total_Reads_R1,Total_Reads_R2,Avg_Quality_R1,Avg_Quality_R2,GC_Content_R1,GC_Content_R2
+1001-Effector_CD4pos_T-S,50000,50000,35.39,35.44,56.63,56.58
+1001-Effector_CD4pos_T-U,50000,50000,36.22,35.77,56.84,56.95
+1003-Effector_CD4pos_T-S,50000,50000,36.21,35.4,49.34,49.35
+1003-Effector_CD4pos_T-U,19899,19899,32.8,32.54,46.31,45.31

@@ -1,0 +1,5 @@
+SampleName	FileName1	FileName2
+1001-Effector_CD4pos_T-S	1001-Effector_CD4pos_T-S_chr22_R1.fastq.gz	1001-Effector_CD4pos_T-S_chr22_R2.fastq.gz
+1001-Effector_CD4pos_T-U	1001-Effector_CD4pos_T-U_chr22_R1.fastq.gz	1001-Effector_CD4pos_T-U_chr22_R2.fastq.gz
+1003-Effector_CD4pos_T-S	1003-Effector_CD4pos_T-S_chr22_R1.fastq.gz	1003-Effector_CD4pos_T-S_chr22_R2.fastq.gz
+1003-Effector_CD4pos_T-U	1003-Effector_CD4pos_T-U_chr22_R1.fastq.gz	1003-Effector_CD4pos_T-U_chr22_R2.fastq.gz

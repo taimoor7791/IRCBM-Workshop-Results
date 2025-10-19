@@ -1,0 +1,30 @@
+Category,Term,Genes,Count,List Total,Pop Hits,Pop Total,P-Value,Benjamini,Fold Enrichment,Bonferroni,FDR,Fisher Exact
+GOTERM_BP_DIRECT,clearance of foreign intracellular DNA,3.61%,3,63,6,19478,1.48E-04,8.53E-02,154.59,8.18E-02,8.50E-02,6.40E-07
+GOTERM_BP_DIRECT,DNA cytosine deamination,3.61%,3,63,9,19478,3.54E-04,9.27E-02,103.06,1.84E-01,9.23E-02,2.67E-06
+GOTERM_BP_DIRECT,negative regulation of single stranded viral RNA replication via double stranded DNA intermediate,3.61%,3,63,11,19478,5.38E-04,9.27E-02,84.32,2.66E-01,9.23E-02,5.22E-06
+GOTERM_BP_DIRECT,cytidine to uridine editing,3.61%,3,63,12,19478,6.45E-04,9.27E-02,77.29,3.10E-01,9.23E-02,6.95E-06
+GOTERM_BP_DIRECT,transposable element silencing,3.61%,3,63,17,19478,1.31E-03,1.51E-01,54.56,5.31E-01,1.51E-01,2.12E-05
+GOTERM_BP_DIRECT,ERAD pathway,4.82%,4,63,96,19478,3.56E-03,3.15E-01,12.88,8.71E-01,3.13E-01,2.64E-04
+GOTERM_BP_DIRECT,negative regulation of type I interferon production,3.61%,3,63,29,19478,3.83E-03,3.15E-01,31.98,8.90E-01,3.13E-01,1.11E-04
+GOTERM_BP_DIRECT,ubiquitin-dependent protein catabolic process,6.02%,5,63,237,19478,6.87E-03,4.94E-01,6.52,9.81E-01,4.92E-01,1.01E-03
+GOTERM_BP_DIRECT,innate immune response,8.43%,7,63,570,19478,9.40E-03,6.01E-01,3.8,9.96E-01,5.99E-01,2.37E-03
+GOTERM_BP_DIRECT,positive regulation of TORC1 signaling,3.61%,3,63,55,19478,1.33E-02,7.19E-01,16.86,1.00E+00,7.16E-01,7.50E-04
+GOTERM_BP_DIRECT,fatty acid biosynthetic process,3.61%,3,63,56,19478,1.37E-02,7.19E-01,16.56,1.00E+00,7.16E-01,7.91E-04
+GOTERM_BP_DIRECT,cellular response to amino acid stimulus,3.61%,3,63,64,19478,1.77E-02,8.47E-01,14.49,1.00E+00,8.44E-01,1.17E-03
+GOTERM_BP_DIRECT,response to hypoxia,4.82%,4,63,178,19478,1.91E-02,8.47E-01,6.95,1.00E+00,8.44E-01,2.64E-03
+GOTERM_BP_DIRECT,DNA-templated transcription,3.61%,3,63,95,19478,3.68E-02,1.00E+00,9.76,1.00E+00,9.98E-01,3.61E-03
+GOTERM_BP_DIRECT,double-strand break repair via break-induced replication,2.41%,2,63,12,19478,3.75E-02,1.00E+00,51.53,1.00E+00,9.98E-01,6.65E-04
+GOTERM_BP_DIRECT,cellular response to L-leucine,2.41%,2,63,12,19478,3.75E-02,1.00E+00,51.53,1.00E+00,9.98E-01,6.65E-04
+GOTERM_BP_DIRECT,cellular response to misfolded protein,2.41%,2,63,13,19478,4.06E-02,1.00E+00,47.57,1.00E+00,9.98E-01,7.85E-04
+GOTERM_BP_DIRECT,defense response to virus,4.82%,4,63,241,19478,4.15E-02,1.00E+00,5.13,1.00E+00,9.98E-01,7.70E-03
+GOTERM_BP_DIRECT,cell projection assembly,2.41%,2,63,16,19478,4.97E-02,1.00E+00,38.65,1.00E+00,9.98E-01,1.20E-03
+GOTERM_BP_DIRECT,signal transduction in response to DNA damage,2.41%,2,63,17,19478,5.28E-02,1.00E+00,36.37,1.00E+00,9.98E-01,1.36E-03
+GOTERM_BP_DIRECT,MAPK cascade,3.61%,3,63,122,19478,5.77E-02,1.00E+00,7.6,1.00E+00,9.98E-01,7.24E-03
+GOTERM_BP_DIRECT,lipoprotein metabolic process,2.41%,2,63,22,19478,6.78E-02,1.00E+00,28.11,1.00E+00,9.98E-01,2.28E-03
+GOTERM_BP_DIRECT,positive regulation of DNA-templated transcription,7.23%,6,63,714,19478,7.66E-02,1.00E+00,2.6,1.00E+00,9.98E-01,2.76E-02
+GOTERM_BP_DIRECT,cellular response to interleukin-4,2.41%,2,63,25,19478,7.67E-02,1.00E+00,24.73,1.00E+00,9.98E-01,2.94E-03
+GOTERM_BP_DIRECT,protein polyubiquitination,3.61%,3,63,148,19478,8.07E-02,1.00E+00,6.27,1.00E+00,9.98E-01,1.22E-02
+GOTERM_BP_DIRECT,positive regulation of vascular associated smooth muscle cell migration,2.41%,2,63,27,19478,8.25E-02,1.00E+00,22.9,1.00E+00,9.98E-01,3.43E-03
+GOTERM_BP_DIRECT,DNA replication initiation,2.41%,2,63,27,19478,8.25E-02,1.00E+00,22.9,1.00E+00,9.98E-01,3.43E-03
+GOTERM_BP_DIRECT,protein targeting to mitochondrion,2.41%,2,63,29,19478,8.84E-02,1.00E+00,21.32,1.00E+00,9.98E-01,3.95E-03
+GOTERM_BP_DIRECT,cellular response to gamma radiation,2.41%,2,63,29,19478,8.84E-02,1.00E+00,21.32,1.00E+00,9.98E-01,3.95E-03
